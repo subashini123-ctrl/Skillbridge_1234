@@ -1,0 +1,61 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#F4F8FC;
+}
+
+header{
+    background:#1E3A8A;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.help-container{
+    width:90%;
+    margin:40px auto;
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.help-card{
+    width:300px;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:.3s;
+}
+
+.help-card:hover{
+    transform:translateY(-8px);
+}
+
+.help-card h2{
+    color:#1E3A8A;
+    margin-bottom:15px;
+}
+
+.help-card p,
+.help-card li{
+    line-height:1.8;
+}
+
+.help-card ul{
+    padding-left:20px;
+}
+
+footer{
+    background:#1E3A8A;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}

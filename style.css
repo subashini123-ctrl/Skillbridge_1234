@@ -1,0 +1,117 @@
+header{
+     background-color:#13348f;
+     color:white;
+     display:flex;
+     justify-content:space-between;
+     align-items:center;
+     padding:5px 10px;
+     border-radius: 10px;
+     width: 1305px;
+     height: 100px;
+}
+.logo img{
+    width: 250px;
+    height: 250 px;
+}
+.logo span{
+    align-items: center;
+     font-size:28px;
+     font-weight:bold;   
+}
+header ul{
+    display: flex;
+    justify-content: flex-end;
+    gap : 30px;
+    margin-left:100px;
+}
+header ul li{
+    list-style: none;
+    padding: 10px;
+
+}
+header ul li a{
+    text-decoration: none;
+    color:white;
+    font-size:18px;
+    transition:0.3s;
+}
+header ul li a:hover{
+    color:#FFD700;
+}
+.content{
+    background:linear-gradient(to right,#1E3A8A,#3B82F6);
+    color:white;
+    text-align:center;
+    padding: 100px 20px;
+}
+.content h1{
+      font-size:50px ;
+      color:#e5e7eb;
+}
+.content p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    background:white;
+    color:#1E3A8A;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#e5e7eb;
+}
+
+.careers{
+    padding:50px;
+}
+
+.careers h2{
+    text-align:center;
+    color:#1E3A8A;
+    margin-bottom:30px;
+}
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#1E3A8A;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#555;
+}
+
+/* Footer */
+footer{
+    background:#1E3A8A;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
